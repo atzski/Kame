@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 160 160" role="img" aria-label="messages">
+<defs><linearGradient id="messages-ink" x2="0" y2="1"><stop stop-color="#287afa"/><stop offset="1" stop-color="#135dff"/></linearGradient><linearGradient id="messages-echo" x2="0" y2="1"><stop stop-color="#b2d1ff"/><stop offset="1" stop-color="#92baff"/></linearGradient><linearGradient id="messages-wave" x2="0" y2="1"><stop stop-color="#e7f0ff"/><stop offset="1" stop-color="#d5e6ff"/></linearGradient>
+<clipPath id="messages-cut0"><path d="M55 67C55 12 145 12 145 67Q145 86 130 96L133 112L114 103Q55 111 55 67Z"/></clipPath><clipPath id="messages-cut1"><path d="M29 121C-4 93 17 53 60 53C124 53 124 137 50 130L26 143Z"/></clipPath></defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="10">
+<path d="M55 67C55 12 145 12 145 67Q145 86 130 96L133 112L114 103Q55 111 55 67Z" transform="translate(2 -6)" fill="url(#messages-echo)" stroke="url(#messages-echo)"/>
+<path d="M55 67C55 12 145 12 145 67Q145 86 130 96L133 112L114 103Q55 111 55 67Z" fill="white"/>
+<g clip-path="url(#messages-cut0)"><path fill="url(#messages-wave)" transform="translate(0 86)" d="M0 0Q20 5 40 0T80 0T120 0T160 0V80H0Z"/></g>
+<path d="M55 67C55 12 145 12 145 67Q145 86 130 96L133 112L114 103Q55 111 55 67Z" stroke="url(#messages-ink)" fill="none"/></g><g stroke-width="10">
+<path d="M29 121C-4 93 17 53 60 53C124 53 124 137 50 130L26 143Z" transform="translate(0 -5)" fill="url(#messages-echo)" stroke="url(#messages-echo)"/>
+<path d="M29 121C-4 93 17 53 60 53C124 53 124 137 50 130L26 143Z" fill="white"/>
+<g clip-path="url(#messages-cut1)"><path fill="url(#messages-wave)" transform="translate(0 110)" d="M0 0Q20 5 40 0T80 0T120 0T160 0V80H0Z"/></g>
+<path d="M29 121C-4 93 17 53 60 53C124 53 124 137 50 130L26 143Z" stroke="url(#messages-ink)" fill="none"/></g>
+<circle cx="42" cy="91" r="5.6" fill="url(#messages-ink)"/><circle cx="60" cy="91" r="5.6" fill="url(#messages-ink)"/><circle cx="78" cy="91" r="5.6" fill="url(#messages-ink)"/></g></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 160 160" role="img" aria-label="favorites">
+<defs><linearGradient id="favorites-ink" x2="0" y2="1"><stop stop-color="#ffcf09"/><stop offset="1" stop-color="#ffb900"/></linearGradient><linearGradient id="favorites-echo" x2="0" y2="1"><stop stop-color="#fff1b6"/><stop offset="1" stop-color="#ffe890"/></linearGradient><linearGradient id="favorites-wave" x2="0" y2="1"><stop stop-color="#fff5d5"/><stop offset="1" stop-color="#ffefb9"/></linearGradient>
+<clipPath id="favorites-cut0"><path d="M70 29Q79 11 88 29L101 54L132 58Q151 61 137 75L115 96L122 126Q127 146 109 137L79 122L49 137Q31 146 36 126L43 96L21 75Q7 61 26 58L57 54Z"/></clipPath></defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="11">
+<path d="M70 29Q79 11 88 29L101 54L132 58Q151 61 137 75L115 96L122 126Q127 146 109 137L79 122L49 137Q31 146 36 126L43 96L21 75Q7 61 26 58L57 54Z" transform="translate(2 -7)" fill="url(#favorites-echo)" stroke="url(#favorites-echo)"/>
+<path d="M70 29Q79 11 88 29L101 54L132 58Q151 61 137 75L115 96L122 126Q127 146 109 137L79 122L49 137Q31 146 36 126L43 96L21 75Q7 61 26 58L57 54Z" fill="white"/>
+<g clip-path="url(#favorites-cut0)"><path fill="url(#favorites-wave)" transform="translate(0 105)" d="M0 0Q20 5 40 0T80 0T120 0T160 0V80H0Z"/></g>
+<path d="M70 29Q79 11 88 29L101 54L132 58Q151 61 137 75L115 96L122 126Q127 146 109 137L79 122L49 137Q31 146 36 126L43 96L21 75Q7 61 26 58L57 54Z" stroke="url(#favorites-ink)" fill="none"/></g>
+</g></svg>

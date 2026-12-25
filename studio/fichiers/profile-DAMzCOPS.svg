@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 160 160" role="img" aria-label="profile">
+<defs><linearGradient id="profile-ink" x2="0" y2="1"><stop stop-color="#a361fa"/><stop offset="1" stop-color="#9052e9"/></linearGradient><linearGradient id="profile-echo" x2="0" y2="1"><stop stop-color="#e1caff"/><stop offset="1" stop-color="#ceb6ff"/></linearGradient><linearGradient id="profile-wave" x2="0" y2="1"><stop stop-color="#f1eaff"/><stop offset="1" stop-color="#e8dfff"/></linearGradient>
+<clipPath id="profile-cut0"><path d="M46 55a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z"/></clipPath><clipPath id="profile-cut1"><path d="M22 131C22 76 136 76 136 131Q136 141 126 141H32Q22 141 22 131Z"/></clipPath></defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="11">
+<path d="M46 55a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z" transform="translate(3 -7)" fill="url(#profile-echo)" stroke="url(#profile-echo)"/>
+<path d="M46 55a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z" fill="white"/>
+<g clip-path="url(#profile-cut0)"><path fill="url(#profile-wave)" transform="translate(0 95)" d="M0 0Q20 5 40 0T80 0T120 0T160 0V80H0Z"/></g>
+<path d="M46 55a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z" stroke="url(#profile-ink)" fill="none"/></g><g stroke-width="11">
+<path d="M22 131C22 76 136 76 136 131Q136 141 126 141H32Q22 141 22 131Z" transform="translate(1 -1)" fill="url(#profile-echo)" stroke="url(#profile-echo)"/>
+<path d="M22 131C22 76 136 76 136 131Q136 141 126 141H32Q22 141 22 131Z" fill="white"/>
+<g clip-path="url(#profile-cut1)"><path fill="url(#profile-wave)" transform="translate(0 123)" d="M0 0Q20 5 40 0T80 0T120 0T160 0V80H0Z"/></g>
+<path d="M22 131C22 76 136 76 136 131Q136 141 126 141H32Q22 141 22 131Z" stroke="url(#profile-ink)" fill="none"/></g>
+</g></svg>

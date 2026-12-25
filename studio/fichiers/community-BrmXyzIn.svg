@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="720 63 640 640" role="img" aria-label="community">
+<defs>
+<linearGradient id="community-ink" x2="0" y2="1"><stop stop-color="#08c69a"/><stop offset="1" stop-color="#00b994"/></linearGradient>
+<linearGradient id="community-echo" x2="0" y2="1"><stop stop-color="#93f7d0"/><stop offset="1" stop-color="#8ef2ce"/></linearGradient>
+<linearGradient id="community-wave" x2="0" y2="1"><stop stop-color="#defcf3"/><stop offset="1" stop-color="#b4f9e3"/></linearGradient>
+<clipPath id="community-inside"><path d="M1280 390A245 245 0 1 1 790 390A245 245 0 1 1 1280 390Z"/></clipPath>
+</defs>
+<path fill="url(#community-echo)" d="M795 286C838 178 940 110 1054 111C1225 111 1345 273 1300 432L1262 336L1049 155Z"/>
+<path fill="#fff" d="M1280 390A245 245 0 1 1 790 390A245 245 0 1 1 1280 390Z"/>
+<path clip-path="url(#community-inside)" fill="url(#community-wave)" d="M790 501C890 462 884 553 992 512S1148 550 1270 483V644H790Z"/>
+<g fill="url(#community-ink)"><g stroke="url(#community-ink)" fill="none">
+<circle cx="1035" cy="390" r="241.5" stroke-width="46"/>
+<g stroke-width="36">
+<ellipse cx="1035" cy="390" rx="101" ry="222"/>
+<path d="M824 308Q1035 382 1246 308M824 493Q1035 419 1246 493"/>
+</g></g>
+<path fill="white" stroke="url(#community-ink)" stroke-width="35" stroke-linejoin="round" d="M1072 518C1072 473 1110 440 1157 440H1198C1244 440 1283 476 1283 522S1244 603 1198 603H1154L1082 635Q1072 639 1072 627Z"/>
+<circle cx="1130" cy="521" r="16.5"/><circle cx="1176" cy="521" r="16.5"/><circle cx="1222" cy="521" r="16.5"/></g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-16 -23 166 166" role="img" aria-label="library">
+<defs><linearGradient id="library-ink" x2="0" y2="1"><stop stop-color="#8863ff"/><stop offset="1" stop-color="#713af2"/></linearGradient><linearGradient id="library-echo" x2="0" y2="1"><stop stop-color="#d8bbff"/><stop offset="1" stop-color="#bb9afa"/></linearGradient><linearGradient id="library-wave" x2="0" y2="1"><stop stop-color="#f0e8ff"/><stop offset="1" stop-color="#e4d9ff"/></linearGradient></defs>
+<g stroke-linecap="round" stroke-linejoin="round"><g transform="translate(18 20) rotate(0)">
+<rect x="-18" y="-23" width="36" height="111" rx="10" fill="url(#library-echo)"/>
+<rect x="-18" y="-12" width="36" height="100" rx="9" stroke="url(#library-ink)" stroke-width="9" fill="white"/>
+<path d="M-13.5 63 Q-7 58 0 62 T13.5 62V79 Q13.5 83.5 9 83.5H-9Q-13.5 83.5-13.5 79Z" fill="url(#library-wave)"/>
+<rect x="-15" y="3" width="30" height="8" rx="3" fill="#835bff"/></g><g transform="translate(54 20) rotate(0)">
+<rect x="-18" y="-23" width="36" height="111" rx="10" fill="url(#library-echo)"/>
+<rect x="-18" y="-12" width="36" height="100" rx="9" stroke="url(#library-ink)" stroke-width="9" fill="white"/>
+<path d="M-13.5 63 Q-7 58 0 62 T13.5 62V79 Q13.5 83.5 9 83.5H-9Q-13.5 83.5-13.5 79Z" fill="url(#library-wave)"/>
+<rect x="-15" y="3" width="30" height="8" rx="3" fill="#835bff"/></g><g transform="translate(91 20) rotate(-18)">
+<rect x="-18" y="-23" width="36" height="111" rx="10" fill="url(#library-echo)"/>
+<rect x="-18" y="-12" width="36" height="100" rx="9" stroke="url(#library-ink)" stroke-width="9" fill="white"/>
+<path d="M-13.5 63 Q-7 58 0 62 T13.5 62V79 Q13.5 83.5 9 83.5H-9Q-13.5 83.5-13.5 79Z" fill="url(#library-wave)"/>
+<rect x="-15" y="3" width="30" height="8" rx="3" fill="#835bff"/></g></g></svg>

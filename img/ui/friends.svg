@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-88 -68 176 176" role="img" aria-label="friends">
+<defs><linearGradient id="friends-ink" x2="0" y2="1"><stop stop-color="#00cdb8"/><stop offset="1" stop-color="#00bba7"/></linearGradient><linearGradient id="friends-echo" x2="0" y2="1"><stop stop-color="#a1f6e1"/><stop offset="1" stop-color="#86ebde"/></linearGradient><linearGradient id="friends-wave" x2="0" y2="1"><stop stop-color="#e1fbf7"/><stop offset="1" stop-color="#c8f6ef"/></linearGradient></defs>
+<g stroke-linecap="round" stroke-linejoin="round"><g transform="translate(36 9) scale(0.82)">
+<circle cx="2" cy="-7" r="36" fill="url(#friends-echo)"/>
+<path d="M-44 64Q-44 22 0 22T45 64Z" fill="url(#friends-echo)"/>
+<circle r="31" fill="white" stroke="url(#friends-ink)" stroke-width="10"/>
+<path d="M-45 69C-45 18 45 18 45 69Q45 78 35 78H-35Q-45 78-45 69Z" fill="white" stroke="url(#friends-ink)" stroke-width="10"/>
+<path d="M-40 61Q-32 57-18 60T10 60T40 61L40 68Q40 73 35 73H-35Q-40 73-40 68Z" fill="url(#friends-wave)"/></g><g transform="translate(-26 -6) scale(1)">
+<circle cx="2" cy="-7" r="36" fill="url(#friends-echo)"/>
+<path d="M-44 64Q-44 22 0 22T45 64Z" fill="url(#friends-echo)"/>
+<circle r="31" fill="white" stroke="url(#friends-ink)" stroke-width="10"/>
+<path d="M-45 69C-45 18 45 18 45 69Q45 78 35 78H-35Q-45 78-45 69Z" fill="white" stroke="url(#friends-ink)" stroke-width="10"/>
+<path d="M-40 61Q-32 57-18 60T10 60T40 61L40 68Q40 73 35 73H-35Q-40 73-40 68Z" fill="url(#friends-wave)"/></g></g></svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 160 160" role="img" aria-label="notifications">
+<defs><linearGradient id="notifications-ink" x2="0" y2="1"><stop stop-color="#ff706c"/><stop offset="1" stop-color="#ff526b"/></linearGradient><linearGradient id="notifications-echo" x2="0" y2="1"><stop stop-color="#ffc6c3"/><stop offset="1" stop-color="#ffabb4"/></linearGradient><linearGradient id="notifications-wave" x2="0" y2="1"><stop stop-color="#ffeced"/><stop offset="1" stop-color="#ffdee3"/></linearGradient>
+<clipPath id="notifications-cut0"><path d="M61 126a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z"/></clipPath><clipPath id="notifications-cut1"><path d="M32 126Q16 126 25 113L33 103C42 90 29 49 67 34C68 16 90 16 91 34C129 49 116 90 125 103L133 113Q142 126 126 126Z"/></clipPath></defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="9">
+<path d="M61 126a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z" transform="translate(0 0)" fill="url(#notifications-echo)" stroke="url(#notifications-echo)"/>
+<path d="M61 126a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z" fill="white"/>
+<g clip-path="url(#notifications-cut0)"><path fill="url(#notifications-wave)" transform="translate(0 155)" d="M0 0Q20 5 40 0T80 0T120 0T160 0V80H0Z"/></g>
+<path d="M61 126a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z" stroke="url(#notifications-ink)" fill="none"/></g><g stroke-width="10">
+<path d="M32 126Q16 126 25 113L33 103C42 90 29 49 67 34C68 16 90 16 91 34C129 49 116 90 125 103L133 113Q142 126 126 126Z" transform="translate(2 -6)" fill="url(#notifications-echo)" stroke="url(#notifications-echo)"/>
+<path d="M32 126Q16 126 25 113L33 103C42 90 29 49 67 34C68 16 90 16 91 34C129 49 116 90 125 103L133 113Q142 126 126 126Z" fill="white"/>
+<g clip-path="url(#notifications-cut1)"><path fill="url(#notifications-wave)" transform="translate(0 100)" d="M0 0Q20 5 40 0T80 0T120 0T160 0V80H0Z"/></g>
+<path d="M32 126Q16 126 25 113L33 103C42 90 29 49 67 34C68 16 90 16 91 34C129 49 116 90 125 103L133 113Q142 126 126 126Z" stroke="url(#notifications-ink)" fill="none"/></g>
+</g></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-88 -16 176 176" role="img" aria-label="achievements">
+<defs><linearGradient id="achievements-ink" x2="0" y2="1"><stop stop-color="#ffc600"/><stop offset="1" stop-color="#ffab00"/></linearGradient><linearGradient id="achievements-echo" x2="0" y2="1"><stop stop-color="#fff39d"/><stop offset="1" stop-color="#ffd86b"/></linearGradient><linearGradient id="achievements-wave" x2="0" y2="1"><stop stop-color="#fff8d8"/><stop offset="1" stop-color="#ffedb0"/></linearGradient></defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path fill="url(#achievements-echo)" d="M-79 45Q-79 11-52 10Q-50-1-38-1H38Q50-1 52 10Q79 11 79 45L47 28V18H-47V28Z"/>
+<path d="M-45 26C-86 20-84 72-44 66L-32 44ZM45 26C86 20 84 72 44 66L32 44Z" fill="white" stroke="url(#achievements-ink)" stroke-width="10"/>
+<path d="M-14 80V107H-22C-35 107-36 123-25 123H25C36 123 35 107 22 107H14V80Z" fill="white" stroke="url(#achievements-ink)" stroke-width="10"/>
+<path d="M-47 20Q-47 12-39 12H39Q47 12 47 20V43A47 47 0 0 1-47 43Z" fill="white"/>
+<path fill="url(#achievements-wave)" d="M-39 65C-25 57-19 71-4 65S14 70 22 66Q31 61 39 65Q0 111-39 65Z"/>
+<path d="M-47 20Q-47 12-39 12H39Q47 12 47 20V43A47 47 0 0 1-47 43Z" fill="none" stroke="url(#achievements-ink)" stroke-width="10"/>
+<path d="M0 26L5.7 37.5L18.6 39.4L9.2 48.5L11.5 61L0 55L-11.5 61L-9.2 48.5L-18.6 39.4L-5.7 37.5Z" fill="url(#achievements-ink)" stroke="url(#achievements-ink)" stroke-width="3.7"/></g></svg>

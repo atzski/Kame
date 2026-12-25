@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 160 160" role="img" aria-label="search">
+<defs><linearGradient id="search-ink" x2="0" y2="1"><stop stop-color="#00caff"/><stop offset="1" stop-color="#00aff2"/></linearGradient><linearGradient id="search-echo" x2="0" y2="1"><stop stop-color="#b2edff"/><stop offset="1" stop-color="#90e8ff"/></linearGradient><linearGradient id="search-wave" x2="0" y2="1"><stop stop-color="#e4f9ff"/><stop offset="1" stop-color="#d3f5ff"/></linearGradient>
+<clipPath id="search-cut0"><path d="M96 115L124 143C137 156 155 137 142 124L114 96Z"/></clipPath><clipPath id="search-cut1"><path d="M19 69a47 47 0 1 0 94 0a47 47 0 1 0 -94 0Z"/></clipPath></defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="10">
+<path d="M96 115L124 143C137 156 155 137 142 124L114 96Z" transform="translate(1 -1)" fill="url(#search-echo)" stroke="url(#search-echo)"/>
+<path d="M96 115L124 143C137 156 155 137 142 124L114 96Z" fill="white"/>
+<g clip-path="url(#search-cut0)"><path fill="url(#search-wave)" transform="translate(0 160)" d="M0 0Q20 5 40 0T80 0T120 0T160 0V80H0Z"/></g>
+<path d="M96 115L124 143C137 156 155 137 142 124L114 96Z" stroke="url(#search-ink)" fill="none"/></g><g stroke-width="11">
+<path d="M19 69a47 47 0 1 0 94 0a47 47 0 1 0 -94 0Z" transform="translate(3 -7)" fill="url(#search-echo)" stroke="url(#search-echo)"/>
+<path d="M19 69a47 47 0 1 0 94 0a47 47 0 1 0 -94 0Z" fill="white"/>
+<g clip-path="url(#search-cut1)"><path fill="url(#search-wave)" transform="translate(0 87)" d="M0 0Q20 5 40 0T80 0T120 0T160 0V80H0Z"/></g>
+<path d="M19 69a47 47 0 1 0 94 0a47 47 0 1 0 -94 0Z" stroke="url(#search-ink)" fill="none"/></g>
+</g></svg>
