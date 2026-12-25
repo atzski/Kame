@@ -7,7 +7,7 @@ Every image and animation here comes from the real iBox app, recorded from a rea
 | Folder | Contents |
 | --- | --- |
 | `branding/` | `ibox-wordmark.png` (current logo, cropped), `social-preview.png` (1280×640, for the repository’s **Settings → General → Social preview** on GitHub) |
-| `demos/` | Animated WebP loops shown in the README (`collection-tour`, `home-collections`, `game-case`, `manual`, `platforms`) |
+| `demos/` | Animated WebP loops of iBox, no longer shown in the README (`collection-tour`, `home-collections`, `game-case`, `manual`, `platforms`) |
 | `screenshots/` | Still WebP screenshots, 1600×900 unless cropped |
 
 Animated WebP is used instead of GIF: the same 15-second library tour weighs about 4 MB in WebP and over 40 MB as a GIF, because of the moving blurred backgrounds. GitHub and current browsers display it.

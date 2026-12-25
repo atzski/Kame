@@ -2,14 +2,42 @@
 
 [← Home](../README.md) · [Download iBox](https://github.com/atzski/ibox/releases/latest)
 
+> Kame is the new name of iBox, and it is not out yet. This guide describes the current download, iBox.
+
 This guide walks you through installation and connecting services. **API keys are optional**: they add features, but you can start using iBox without them.
 
 ## 1. Install iBox
+
+### Windows
 
 1. Open the [latest release](https://github.com/atzski/ibox/releases/latest).
 2. Under **Assets**, download the Windows file ending in `-setup.exe`.
 3. Open the file, follow the installer, and launch iBox.
 4. Follow the setup wizard to choose your game folders and configure your emulators.
+
+Windows 10 or 11, 64-bit. iBox then offers each new version itself.
+
+### Steam Deck (beta)
+
+In Desktop Mode, open Konsole and run:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/atzski/ibox/main/scripts/install-steamdeck.sh | bash
+```
+
+The script installs the latest release in your home folder, without administrator rights and without touching SteamOS, then offers to add iBox to Steam. You can also open [`Installer-iBox.desktop`](https://raw.githubusercontent.com/atzski/ibox/main/scripts/Installer-iBox.desktop), or download the `.AppImage` by hand and mark it as executable.
+
+iBox finds your Steam games, the Epic, GOG and Amazon games installed with Heroic, and your Lutris games. Hosting a Remote Play game, the in-game overlay and stores without a Linux version stay on Windows. To update, repair or uninstall, see [STEAMDECK-INSTALL.md](STEAMDECK-INSTALL.md) (in French).
+
+### Android (alpha)
+
+1. On your device, download the file ending in `_android-arm64.apk` from the [latest release](https://github.com/atzski/ibox/releases/latest) and open it.
+2. Allow your browser or file manager to install apps when Android asks, then install.
+3. Open iBox and allow access to all files, so it can read your game folders.
+
+It needs Android 7 or newer, a 64-bit (arm64) device and an up-to-date Android System WebView. Android does not let another app install RetroArch cores: download each core once in RetroArch (**Main Menu → Online Updater → Core Downloader**).
+
+### Your games and emulators
 
 Your games remain in their original folders. iBox does not include games, BIOS files or emulators: use your own legally obtained files.
 
@@ -94,14 +122,75 @@ iBox works with a controller, a keyboard or a mouse, and you can switch between 
 
 Open a case and click its booklet to read the game's manual. If none was found, **Manual** on the game page offers the versions found, or lets you import any PDF.
 
-During a game, **Alt+E** opens the iBox overlay to save a screenshot or a clip of the last seconds.
+Press **R** on the shelf to let iBox pick a game at random.
 
-## 5. Troubleshooting
+During a game on Windows, **Alt+X** opens the iBox menu, to take a screenshot for example. The shortcut can be changed in **Settings → System**.
+
+## 5. Consoles and emulators
+
+| Family | Consoles |
+| --- | --- |
+| Nintendo | NES, Super NES, Nintendo 64, GameCube, Wii, Wii U, Switch, Switch 2, Game Boy, Game Boy Color, Game Boy Advance, DS, 3DS |
+| Sony | PlayStation, PlayStation 2, PlayStation 3, PlayStation 4, PlayStation 5, PSP |
+| Microsoft | Xbox, Xbox 360, Xbox Series X\|S |
+| Sega | Master System, Mega Drive, Game Gear, Saturn, Dreamcast |
+| Atari | 2600, Jaguar |
+| PC (Windows) | Steam, Epic, GOG, EA, Ubisoft, Xbox / PC Game Pass, Battle.net, Rockstar, Riot and any `.exe` |
+
+iBox can install, link or launch Dolphin, Cemu, Eden, Azahar, melonDS, mGBA, SameBoy, Mesen, Rosalie's Mupen GUI, DuckStation, PCSX2, RPCS3, PPSSPP, Play!, shadPS4, xemu, Xenia Canary, Flycast, Genesis Plus GX, Yabause, Beetle Saturn, Stella, BigPEmu, RetroArch and its cores, among others. PlayStation 4, PlayStation 5 and Xbox Series X|S emulation is experimental: iBox checks that your PC has what those emulators need.
+
+**SmartConfig** suggests settings for one game at a time, from configurations shared on [EmuReady](https://www.emuready.com) and ranked by how close the hardware is to yours. Your previous settings are saved first and come back in one click.
+
+## 6. Remote Play (experimental)
+
+Turn it on in **Settings → Remote Play**. The game runs on your Windows PC; your friends see it in their own iBox and play with their own controller. It needs an iNetbox account, and up to five friends can join.
+
+| Role | What a guest can do |
+| --- | --- |
+| Spectator | Watch and listen |
+| Player | Play with their own controller |
+| Collaborator | Also use the keyboard and mouse, after you confirm it |
+
+Compare the security code with your friend before you start. **Ctrl+Alt+Shift+F12** stops everything at once, and locking Windows ends the session. Technical details: [REMOTE-PLAY.md](REMOTE-PLAY.md) (in French).
+
+## 7. Music plugin
+
+[Music in the Box](https://github.com/atzski/music-in-the-box) plays YouTube Music over your games. Install it from **Settings → Plugins**, where its permissions are shown first.
+
+## 8. Troubleshooting
 
 - **Key rejected:** check that you signed in to the correct account, copy the entire key without extra spaces, and try again.
 - **Steam games missing:** check the public game details setting, then refresh your library.
 - **Missing artwork or achievements:** the service may not have a result for that game. Check the game name and your connection to the service.
 - **No manual in the box:** iBox only keeps a manual when it is sure of the edition. Use **Manual** on the game page to pick one of the versions found, import a PDF, or select **Refresh manuals** in **Settings → Manuals**.
 - **Need help?** Open an [iBox issue](https://github.com/atzski/ibox/issues) with your version, the steps you followed and the error message. Do not share your keys or personal information.
+
+## 9. Questions
+
+### Windows or my antivirus flags the installer
+
+The installer is not signed with a paid code-signing certificate yet, so Windows SmartScreen and some antivirus programs may warn about it. Every release lists the SHA-256 of its files in `SHA256SUMS.txt`, so you can check your download. Updates are signed, and iBox checks them before installing.
+
+### Is it free? Do I need an account?
+
+It is free and open source, under the MIT licence. No account is required. The optional iNetbox account is only needed for friends, the Community and Remote Play.
+
+### Does it replace my emulators or launchers?
+
+No. Games start through the emulator you choose, or through their own store. An emulator you already use is never replaced without asking.
+
+### Does it work offline?
+
+Yes, once your library is set up. Artwork, manuals, SmartConfig suggestions, updates and iNetbox features need a connection.
+
+### Where is my data?
+
+On your device: `%APPDATA%\app.ibox.desktop` on Windows, `~/.local/share/app.ibox.desktop` on Steam Deck. Dated library backups can be restored from **Settings → Library**. There is no telemetry, and each online source can be turned off in the settings.
+
+### Which languages are available?
+
+English, French, Japanese and Brazilian Portuguese. To add yours, see [TRANSLATING.md](TRANSLATING.md).
+
+---
 
 External websites can change their menus. If a step no longer matches, follow the service’s current instructions and let us know in an issue.
