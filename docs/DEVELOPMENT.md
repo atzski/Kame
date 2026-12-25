@@ -1,8 +1,10 @@
-# Developing iBox
+# Developing Kame
+
+> Kame was called iBox. The code, the file names and the identifiers in this repository still use the old name.
 
 [← Home](../README.md) · [User guide](GUIDE.md)
 
-iBox is a Windows desktop app built with **Tauri 2** (Rust, WebView2) and **React 19**, **TypeScript**, **Three.js** (React Three Fiber) and **SQLite**. This page is for people who want to build it, read the code or contribute.
+Kame is a Windows desktop app built with **Tauri 2** (Rust, WebView2) and **React 19**, **TypeScript**, **Three.js** (React Three Fiber) and **SQLite**. This page is for people who want to build it, read the code or contribute.
 
 ## Requirements
 
@@ -25,7 +27,7 @@ cd src-tauri && cargo test --test live_sources -- --ignored --nocapture   # real
 npm run tauri build -- --bundles nsis --config src-tauri/tauri.ci.conf.json
 ```
 
-In the browser preview (`npm run dev`), native features (scanning, launching, iNetbox) are unavailable; iBox shows a small library of fictional demo games instead.
+In the browser preview (`npm run dev`), native features (scanning, launching, iNetbox) are unavailable; Kame shows a small library of fictional demo games instead.
 
 ## Continuous integration
 
@@ -49,13 +51,13 @@ The ScreenScraper developer credentials used to find manuals are never in the re
 
 The standalone `ibox.exe` and the NSIS installer share the same Windows data folder, `%APPDATA%\app.ibox.desktop`. Game files always stay in their original folders.
 
-Under **Settings → Library → Library backups**, pick a backup by date and number of games. iBox closes after confirmation; on the next launch, the previous database is archived in a `before-restore-*` folder. Backups cover the SQLite database only: game files and cached images stay on disk.
+Under **Settings → Library → Library backups**, pick a backup by date and number of games. Kame closes after confirmation; on the next launch, the previous database is archived in a `before-restore-*` folder. Backups cover the SQLite database only: game files and cached images stay on disk.
 
 ## Profile Studio and Riot Data Dragon
 
 **Settings → Profile → Customize** edits the local profile with a live preview. Imported photos and banners stay on the PC. Riot references are saved without copying remote images into the repository.
 
-**Riot Data Dragon** is configured under **Avatar sources**; its catalogue is paginated and images come from Riot's CDN. Before any wider public distribution of this feature, iBox must be registered and submitted to Riot's review. See the [Riot policies](https://developer.riotgames.com/policies/general).
+**Riot Data Dragon** is configured under **Avatar sources**; its catalogue is paginated and images come from Riot's CDN. Before any wider public distribution of this feature, Kame must be registered and submitted to Riot's review. See the [Riot policies](https://developer.riotgames.com/policies/general).
 
 ## Technical documentation
 
@@ -63,15 +65,15 @@ Most design notes are written in French.
 
 - [Architecture and design system](ARCHITECTURE.md)
 - [Real library](PHASE2.md) · [Metadata and artwork](PHASE3.md) · [Emulators](PHASE4.md) · [Cases per console, controllers](PHASE5.md)
-- [PC games](PC.md) · [iBox Platforms](PLATFORMS.md) · [Emulator launch profiles](EMULATORS.md)
+- [PC games](PC.md) · [Consoles](PLATFORMS.md) · [Emulator launch profiles](EMULATORS.md)
 - [Artwork sources and licences](PROVIDERS.md) · [3D assets](ASSETS.md)
-- [iBox SmartConfig](SMARTCONFIG.md) · [Remote Play](REMOTE-PLAY.md) · [iNetbox database](INETBOX-DATABASE.md) · [Road to 1.0](ROADMAP-1.0.md)
+- [SmartConfig](SMARTCONFIG.md) · [Remote Play](REMOTE-PLAY.md) · [iNetbox database](INETBOX-DATABASE.md) · [Road to 1.0](ROADMAP-1.0.md)
 - [Regenerating the README media](media/README.md)
 
 ## Reporting a bug
 
-[Open an issue](https://github.com/atzski/ibox/issues) with your iBox version (**Settings → System**), what you did and what happened. Check screenshots and logs for private information first, and never share API keys.
+[Open an issue](https://github.com/atzski/ibox/issues) with your Kame version (**Settings → System**), what you did and what happened. Check screenshots and logs for private information first, and never share API keys.
 
 ## Licence
 
-iBox code is released under the [MIT licence](../LICENSE). The Cal Sans font is under the [SIL Open Font License](../src/assets/fonts/cal-sans/OFL.txt). Licence notices included in the repository still apply to the components they cover.
+Kame code is released under the [MIT licence](../LICENSE). The Cal Sans font is under the [SIL Open Font License](../src/assets/fonts/cal-sans/OFL.txt). Licence notices included in the repository still apply to the components they cover.

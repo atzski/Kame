@@ -1,6 +1,6 @@
-# Translating iBox
+# Translating Kame
 
-iBox is written in French in the code, and shown in English by default. Every other
+Kame is written in French in the code, and shown in English by default. Every other
 language is one file in `src/i18n/`, next to `en.ts`. Thank you for helping!
 
 ## How it works
@@ -46,7 +46,7 @@ $env:I18N_MISSING="pt-BR"; npx vitest run src/i18n/languages.test.ts  # PowerShe
 - A placeholder stuck to a word in the key (`jeu{1}`) is a plural mark. In your text,
   `{1?s}` writes `s` only when there is more than one; write `{1?}` or leave it out if your
   language has no plural ending.
-- Brand and product names: iBox, Steam, RetroArch, iClips, Music in the Box, SmartConfig.
+- Brand and product names: Kame, iBox, Steam, RetroArch, iClips, Music in the Box, SmartConfig.
 - No emoji.
 
 ## What is translated
@@ -74,7 +74,7 @@ node scripts/i18n-missing.mjs           # every missing text, per language
 node scripts/i18n-missing.mjs ef625b9   # only texts added since that commit
 ```
 
-Rule for the iBox team: every visible text added or changed goes into every language file in
+Rule for the Kame team: every visible text added or changed goes into every language file in
 the same commit (`en.ts`, `ja.ts`, `pt-BR.ts`…), so this command prints 0 for each language.
 
 The tests fail only on a mistake that would break a text (a placeholder that is not in its
@@ -82,5 +82,5 @@ key, a value that is not a string). Missing keys are reported, never blocking.
 
 In the web preview, pick your language in Settings › Appearance › Language (the page reloads).
 During development every language is listed; in released builds a language is offered once at
-least half of the texts are translated. A new install picks the Windows language when iBox
+least half of the texts are translated. A new install picks the Windows language when Kame
 offers it, English otherwise.
