@@ -10,14 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://atzski.github.io/ibox/">Website</a> ·
+  <a href="https://atzski.github.io/Kame/">Website</a> ·
   <a href="https://discord.gg/xg6uQbYGZK">Discord</a> ·
-  <a href="https://github.com/atzski/ibox/releases/latest">Download</a> ·
   <a href="README.fr.md">Français</a>
 </p>
 
 > [!NOTE]
-> **Kame is the new name of iBox, and it is not out yet.** The current download is still iBox, with its old name and look.
+> **Kame is the new name of iBox. The alpha is coming this week.** Join our [Discord](https://discord.gg/xg6uQbYGZK) to know when it is out.
 
 ## What it does
 
@@ -32,19 +31,11 @@ It is a library and a launcher, not an emulator. It does not include games, BIOS
 
 ## Install
 
-**Windows 10 and 11.** Download the `-setup.exe` file from the [latest release](https://github.com/atzski/ibox/releases/latest) and open it. If Windows shows a warning, [here is why](docs/GUIDE.md#windows-or-my-antivirus-flags-the-installer).
-
-**Steam Deck (beta).** In Desktop Mode, open Konsole and run:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/atzski/ibox/main/scripts/install-steamdeck.sh | bash
-```
-
-**Android (alpha).** Download the `.apk` file from the [latest release](https://github.com/atzski/ibox/releases/latest) and open it on your device.
+Kame will be available for Windows, Steam Deck and Android. The downloads open with the alpha.
 
 ## Help
 
-Read the [guide](docs/GUIDE.md), ask on [Discord](https://discord.gg/xg6uQbYGZK) or [open an issue](https://github.com/atzski/ibox/issues). To build the app yourself, see the [development guide](docs/DEVELOPMENT.md).
+Read the [guide](docs/GUIDE.md), ask on [Discord](https://discord.gg/xg6uQbYGZK) or [open an issue](https://github.com/atzski/Kame/issues). To build the app yourself, see the [development guide](docs/DEVELOPMENT.md).
 
 ## Credits and licence
 

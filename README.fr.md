@@ -10,14 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://atzski.github.io/ibox/fr.html">Site</a> ·
+  <a href="https://atzski.github.io/Kame/fr.html">Site</a> ·
   <a href="https://discord.gg/xg6uQbYGZK">Discord</a> ·
-  <a href="https://github.com/atzski/ibox/releases/latest">Télécharger</a> ·
   <a href="README.md">English</a>
 </p>
 
 > [!NOTE]
-> **Kame est le nouveau nom d’iBox, et n’est pas encore sorti.** Le téléchargement actuel est toujours iBox, avec son ancien nom et son ancien visuel.
+> **Kame est le nouveau nom d’iBox. L’alpha arrive cette semaine.** Rejoignez notre [Discord](https://discord.gg/xg6uQbYGZK) pour savoir quand elle sort.
 
 ## Ce que ça fait
 
@@ -32,19 +31,11 @@ C’est une bibliothèque et un lanceur, pas un émulateur. Aucun jeu, BIOS ou f
 
 ## Installer
 
-**Windows 10 et 11.** Téléchargez le fichier `-setup.exe` de la [dernière version](https://github.com/atzski/ibox/releases/latest) et ouvrez-le. Si Windows affiche un avertissement, [voici pourquoi](docs/GUIDE.md#windows-or-my-antivirus-flags-the-installer) (en anglais).
-
-**Steam Deck (bêta).** En Mode Bureau, ouvrez Konsole et lancez :
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/atzski/ibox/main/scripts/install-steamdeck.sh | bash
-```
-
-**Android (alpha).** Téléchargez le fichier `.apk` de la [dernière version](https://github.com/atzski/ibox/releases/latest) et ouvrez-le sur votre appareil.
+Kame sera disponible sur Windows, Steam Deck et Android. Les téléchargements ouvriront avec l’alpha.
 
 ## Aide
 
-Lisez le [guide](docs/GUIDE.md) (en anglais), demandez sur [Discord](https://discord.gg/xg6uQbYGZK) ou [ouvrez un ticket](https://github.com/atzski/ibox/issues). Pour compiler l’application, voyez le [guide de développement](docs/DEVELOPMENT.md).
+Lisez le [guide](docs/GUIDE.md) (en anglais), demandez sur [Discord](https://discord.gg/xg6uQbYGZK) ou [ouvrez un ticket](https://github.com/atzski/Kame/issues). Pour compiler l’application, voyez le [guide de développement](docs/DEVELOPMENT.md).
 
 ## Crédits et licence
 

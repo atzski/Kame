@@ -1,8 +1,8 @@
 # Getting started with Kame
 
-[← Home](../README.md) · [Download Kame](https://github.com/atzski/ibox/releases/latest)
+[← Home](../README.md) · [Discord](https://discord.gg/xg6uQbYGZK)
 
-> Kame was called iBox, and the new version is not out yet. Until then, the download, its menus and its files still say iBox.
+> Kame was called iBox. The alpha is coming this week: the downloads below open with it.
 
 This guide walks you through installation and connecting services. **API keys are optional**: they add features, but you can start using Kame without them.
 
@@ -10,7 +10,7 @@ This guide walks you through installation and connecting services. **API keys ar
 
 ### Windows
 
-1. Open the [latest release](https://github.com/atzski/ibox/releases/latest).
+1. Open the [latest release](https://github.com/atzski/Kame/releases/latest).
 2. Under **Assets**, download the Windows file ending in `-setup.exe`.
 3. Open the file, follow the installer, and launch Kame.
 4. Follow the setup wizard to choose your game folders and configure your emulators.
@@ -22,16 +22,16 @@ Windows 10 or 11, 64-bit. Kame then offers each new version itself.
 In Desktop Mode, open Konsole and run:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/atzski/ibox/main/scripts/install-steamdeck.sh | bash
+curl -fsSL https://raw.githubusercontent.com/atzski/Kame/main/scripts/install-steamdeck.sh | bash
 ```
 
-The script installs the latest release in your home folder, without administrator rights and without touching SteamOS, then offers to add Kame to Steam. You can also open [`Installer-iBox.desktop`](https://raw.githubusercontent.com/atzski/ibox/main/scripts/Installer-iBox.desktop), or download the `.AppImage` by hand and mark it as executable.
+The script installs the latest release in your home folder, without administrator rights and without touching SteamOS, then offers to add Kame to Steam. You can also open [`Installer-iBox.desktop`](https://raw.githubusercontent.com/atzski/Kame/main/scripts/Installer-iBox.desktop), or download the `.AppImage` by hand and mark it as executable.
 
 Kame finds your Steam games, the Epic, GOG and Amazon games installed with Heroic, and your Lutris games. Hosting a Remote Play game, the in-game overlay and stores without a Linux version stay on Windows. To update, repair or uninstall, see [STEAMDECK-INSTALL.md](STEAMDECK-INSTALL.md) (in French).
 
 ### Android (alpha)
 
-1. On your device, download the file ending in `_android-arm64.apk` from the [latest release](https://github.com/atzski/ibox/releases/latest) and open it.
+1. On your device, download the file ending in `_android-arm64.apk` from the [latest release](https://github.com/atzski/Kame/releases/latest) and open it.
 2. Allow your browser or file manager to install apps when Android asks, then install.
 3. Open Kame and allow access to all files, so it can read your game folders.
 
@@ -163,7 +163,7 @@ Compare the security code with your friend before you start. **Ctrl+Alt+Shift+F1
 - **Steam games missing:** check the public game details setting, then refresh your library.
 - **Missing artwork or achievements:** the service may not have a result for that game. Check the game name and your connection to the service.
 - **No manual in the box:** Kame only keeps a manual when it is sure of the edition. Use **Manual** on the game page to pick one of the versions found, import a PDF, or select **Refresh manuals** in **Settings → Manuals**.
-- **Need help?** Open an [Kame issue](https://github.com/atzski/ibox/issues) with your version, the steps you followed and the error message. Do not share your keys or personal information.
+- **Need help?** Open an [Kame issue](https://github.com/atzski/Kame/issues) with your version, the steps you followed and the error message. Do not share your keys or personal information.
 
 ## 9. Questions
 

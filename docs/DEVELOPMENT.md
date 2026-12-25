@@ -31,7 +31,7 @@ In the browser preview (`npm run dev`), native features (scanning, launching, iN
 
 ## Continuous integration
 
-The [Windows build](../.github/workflows/windows.yml) workflow runs the TypeScript and Rust tests, then builds a test NSIS installer and its SHA-256 checksum, attached to the workflow run. These CI artifacts are not official releases: official versions are published on the [Releases page](https://github.com/atzski/ibox/releases). See [RELEASE.md](RELEASE.md) (in French).
+The [Windows build](../.github/workflows/windows.yml) workflow runs the TypeScript and Rust tests, then builds a test NSIS installer and its SHA-256 checksum, attached to the workflow run. These CI artifacts are not official releases: official versions are published on the [Releases page](https://github.com/atzski/Kame/releases). See [RELEASE.md](RELEASE.md) (in French).
 
 Public builds let you import your own menu music under **Settings → Sound**. Media fetched from artwork providers are not included in the repository.
 
@@ -72,7 +72,7 @@ Most design notes are written in French.
 
 ## Reporting a bug
 
-[Open an issue](https://github.com/atzski/ibox/issues) with your Kame version (**Settings → System**), what you did and what happened. Check screenshots and logs for private information first, and never share API keys.
+[Open an issue](https://github.com/atzski/Kame/issues) with your Kame version (**Settings → System**), what you did and what happened. Check screenshots and logs for private information first, and never share API keys.
 
 ## Licence
 

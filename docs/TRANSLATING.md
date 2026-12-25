@@ -14,7 +14,7 @@ language is one file in `src/i18n/`, next to `en.ts`. Thank you for helping!
 
 ## Add or complete a language
 
-1. Fork `atzski/ibox`, then open `src/i18n/<code>.ts`. If it does not exist, copy
+1. Fork `atzski/Kame`, then open `src/i18n/<code>.ts`. If it does not exist, copy
    `src/i18n/pt-BR.ts` and rename it with a BCP 47 code (`de`, `es`, `zh-CN`…).
 2. Set `NAME` to the name of the language, written in that language (`"Deutsch"`).
 3. Copy entries from `en.ts` into `STRINGS` and translate the values:

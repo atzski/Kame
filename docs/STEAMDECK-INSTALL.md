@@ -1,6 +1,6 @@
 # Installer Kame sur Steam Deck
 
-> Kame s'appelait iBox, et la nouvelle version n'est pas encore sortie. D'ici là, le téléchargement, ses menus et ses fichiers s'appellent toujours iBox.
+> Kame s'appelait iBox. L'alpha arrive cette semaine : les téléchargements ci-dessous ouvriront avec elle.
 
 Kame pour Steam Deck est une AppImage : un seul fichier, rangé dans votre dossier personnel, sans
 droits d'administrateur et sans toucher à SteamOS. Trois façons de l'installer, de la plus courte à
@@ -12,7 +12,7 @@ Le script d'installation est `scripts/install-steamdeck.sh` ; ce qu'il fait est 
 ## 1. En deux gestes, sans clavier
 
 1. Dans le navigateur du Mode Bureau, téléchargez
-   [`Installer-iBox.desktop`](https://raw.githubusercontent.com/atzski/ibox/main/scripts/Installer-iBox.desktop)
+   [`Installer-iBox.desktop`](https://raw.githubusercontent.com/atzski/Kame/main/scripts/Installer-iBox.desktop)
    (clic droit › Enregistrer la cible du lien).
 2. Ouvrez le fichier téléchargé (dossier Téléchargements) et acceptez de l'exécuter.
 
@@ -23,13 +23,13 @@ si vous l'avez demandé, dans votre bibliothèque Steam.
 ## 2. En une ligne, dans Konsole
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/atzski/ibox/main/scripts/install-steamdeck.sh | bash
+curl -fsSL https://raw.githubusercontent.com/atzski/Kame/main/scripts/install-steamdeck.sh | bash
 ```
 
 Pour lire le script avant de le lancer :
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/atzski/ibox/main/scripts/install-steamdeck.sh
+curl -fsSLO https://raw.githubusercontent.com/atzski/Kame/main/scripts/install-steamdeck.sh
 less install-steamdeck.sh
 bash install-steamdeck.sh
 ```
@@ -40,7 +40,7 @@ Options : `--steam` (ajoute à Steam sans demander), `--no-steam` (ne touche pas
 ## 3. À la main
 
 1. Téléchargez `iBox_<version>_amd64.AppImage` sur la
-   [page des versions](https://github.com/atzski/ibox/releases/latest) et rangez-le dans un dossier
+   [page des versions](https://github.com/atzski/Kame/releases/latest) et rangez-le dans un dossier
    (par exemple `Applications`).
 2. Clic droit › Propriétés › Permissions : cochez **Est exécutable**, puis ouvrez Kame.
 3. Quittez Steam, puis dans Kame : Paramètres › Système › **Ajouter Kame à Steam**.
@@ -49,7 +49,7 @@ Options : `--steam` (ajoute à Steam sans demander), `--no-steam` (ne touche pas
 
 | Étape | Détail |
 | --- | --- |
-| Version | Lit `latest.json` de la dernière version publiée sur `github.com/atzski/ibox`, le fichier que lit aussi la mise à jour automatique de Kame. Seule une AppImage hébergée parmi ces versions est acceptée. |
+| Version | Lit `latest.json` de la dernière version publiée sur `github.com/atzski/Kame`, le fichier que lit aussi la mise à jour automatique de Kame. Seule une AppImage hébergée parmi ces versions est acceptée. |
 | Téléchargement | Dans `~/Applications`, sous un nom provisoire. |
 | Vérification | Empreinte SHA-256 comparée à `SHA256SUMS.txt` de la même version. Si elle ne correspond pas, rien n'est installé et une installation existante n'est pas touchée. |
 | Mise en place | `~/Applications/iBox.AppImage`, exécutable. Le nom est fixe : raccourcis et entrée Steam restent valables après chaque mise à jour, que Kame fait ensuite lui-même, sur place. |
