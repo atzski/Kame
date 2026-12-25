@@ -83,7 +83,7 @@ h1 { font-size: clamp(3.3rem, 6.7vw, 7rem); }
 .eyeR { left: 55.67%; top: 57.57%; width: 5.67%; }
 .eyes { position: absolute; inset: 0; transform-origin: 50% 65.2%; animation: blink 7s 2s infinite; }
 /* une lueur derrière lui, comme la nuit dans l'app : ses yeux sombres restent visibles, ses calques ne changent pas */
-.kame::before, .brand::before { content: ""; position: absolute; z-index: -1; left: 22%; right: 22%; top: 34%; bottom: 0; border-radius: 50%; background: radial-gradient(closest-side, rgb(255 226 210) 45%, rgb(255 212 192 / .85) 68%, transparent); }
+.kame::before, .brand::before, .face::before { content: ""; position: absolute; z-index: -1; left: 22%; right: 22%; top: 34%; bottom: 0; border-radius: 50%; background: radial-gradient(closest-side, rgb(255 226 210) 45%, rgb(255 212 192 / .85) 68%, transparent); }
 .kame { isolation: isolate; }
 .brand { position: relative; isolation: isolate; }
 .brand::before { left: 9px; right: auto; width: 24px; top: 9px; bottom: auto; height: 22px; }
@@ -210,6 +210,8 @@ main:focus { outline: none; }
 .text :is(th, td) { padding: 11px 14px 11px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .text th { font-weight: 600; color: var(--soft); }
 .lost main { display: grid; place-content: center; justify-items: center; gap: 18px; min-height: 100svh; padding: 24px; text-align: center; }
+.face { position: relative; isolation: isolate; display: block; }
+.face img { display: block; }
 .lost h1 { font-size: clamp(2.4rem, 6vw, 4.8rem); }
 .lost p { color: var(--soft); }
 
